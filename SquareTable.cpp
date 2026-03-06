@@ -1,0 +1,1 @@
+#include "SquareTable.h"
